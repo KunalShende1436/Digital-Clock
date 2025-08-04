@@ -19,3 +19,14 @@ Time format toggle (12/24-hour)
 Basic UI (LED, LCD, or software GUI)
 
 Alarm functionality (optional)
+
+3. Technical Requirements
+Microcontroller or OS platform (e.g., Arduino, Raspberry Pi, Windows)
+
+Display unit (LED, LCD, or GUI framework like Tkinter or PyQt)
+
+Time source (RTC module or system time)
+
+Programming language (C/C++, Python, JavaScript, or Java)
+
+Power supply (battery or USB)
