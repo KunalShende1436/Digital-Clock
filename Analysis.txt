@@ -8,3 +8,14 @@ Synchronize with system or network time
 Provide a user-friendly interface
 
 Optional: Include alarm, stopwatch, or time zone features
+
+2. Project Scope
+In Scope:
+
+Real-time clock display
+
+Time format toggle (12/24-hour)
+
+Basic UI (LED, LCD, or software GUI)
+
+Alarm functionality (optional)
