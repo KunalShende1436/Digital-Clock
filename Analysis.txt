@@ -1,0 +1,10 @@
+1. Project Objectives
+Display current time in HH:MM:SS format
+
+Support 12-hour and 24-hour formats
+
+Synchronize with system or network time
+
+Provide a user-friendly interface
+
+Optional: Include alarm, stopwatch, or time zone features
