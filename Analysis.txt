@@ -30,3 +30,14 @@ Time source (RTC module or system time)
 Programming language (C/C++, Python, JavaScript, or Java)
 
 Power supply (battery or USB)
+
+4. Project Timeline
+Requirements gathering: 1 week
+
+Design and prototyping: 1 week
+
+Development: 2–3 weeks
+
+Testing and QA: 1 week
+
+Deployment and documentation: 2–3 days
