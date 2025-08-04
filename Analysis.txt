@@ -41,3 +41,12 @@ Development: 2–3 weeks
 Testing and QA: 1 week
 
 Deployment and documentation: 2–3 days
+
+5. Budget Estimate
+Hardware components: ₹1,500 – ₹3,000
+
+Development tools: Free or open-source
+
+Labor (development and QA): ₹20,000 – ₹50,000
+
+Miscellaneous expenses: ₹2,000
