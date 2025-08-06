@@ -3,28 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Digital Clock</title>
-  <link rel="stylesheet" href="style.css" />
+  <title>Countdown Timer</title>
+  <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-  <div class="container">
-    <h1>PREVIEW</h1>
-    <p>THE TIME IS NOW</p>
-    <div class="clock">
-      <div class="box hour">
-        <span id="hours">00</span>
-        <p>HOURS</p>
+  <div id="clock">
+    <h2>The time is now</h2>
+    <div id="time">
+      <div>
+        <span id="hour">00</span>
+        <span>Hours</span>
       </div>
-      <div class="box minute">
+      <div>
         <span id="minutes">00</span>
-        <p>MINUTES</p>
+        <span>Minutes</span>
       </div>
-      <div class="box second">
+      <div>
         <span id="seconds">00</span>
-        <p>SECONDS</p>
+        <span>Seconds</span>
+      </div>
+      <div>
+        <span id="ampm">AM</span>
+        <span>AM/PM</span>
       </div>
     </div>
   </div>
-  <script src="script.js"></script>
 </body>
+<script src="script.js"></script>
 </html>
